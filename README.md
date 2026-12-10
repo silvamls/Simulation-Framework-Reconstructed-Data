@@ -97,7 +97,7 @@ If you use this code, please cite the paper:
 
 > Silva, M. L. S. et al. *Filling the gaps: impacts of reconstructed fisheries data on stock assessment bias and performance.* Fisheries Research (under revision, FISH16223).
 
-Please update the reference with the final volume and DOI when the paper is published.
+
 
 ## Contact
 
